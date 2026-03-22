@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayvaz Automations – KI-Automatisierung für Unternehmen</title>
-  <meta name="description" content="Ayvaz Automations – Voice AI Telefonassistenten, automatisierte Terminbuchung, SMS Erinnerungen und KI-Infrastruktur für Ihr Unternehmen.">
-  <meta name="keywords" content="KI Automatisierung, Voice AI, Telefonassistent, Terminbuchung, SMS Erinnerungen, Unternehmen automatisieren">
-  <meta property="og:title" content="Ayvaz Automations – KI-Automatisierung für Unternehmen">
-  <meta property="og:description" content="Weniger Telefonate. Weniger Verwaltungsaufwand. Mehr Zeit für Ihr Kerngeschäft.">
+  <title>Ayvaz Automations – Kundenkommunikation automatisiert</title>
+  <meta name="description" content="Wir automatisieren Ihre Terminbuchung, Anrufe und Kundenkommunikation. Unsere KI übernimmt Anrufe, bucht Termine und reduziert No-Shows.">
+  <meta name="keywords" content="KI Automatisierung, Terminbuchung, Anrufe automatisieren, No-Shows reduzieren, Kundenkommunikation">
+  <meta property="og:title" content="Ayvaz Automations – Kundenkommunikation automatisiert">
+  <meta property="og:description" content="Unsere KI übernimmt Anrufe, bucht Termine automatisch und reduziert No-Shows – vollständig integriert in Ihr System.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_AT">
   <meta property="og:site_name" content="Ayvaz Automations">
@@ -20,54 +20,15 @@
     "name": "Ayvaz Automations",
     "url": "https://www.ayvaz.at",
     "logo": "https://www.ayvaz.at/logo.png",
-    "description": "AI-Automatisierung für Unternehmen: Voice AI Telefonassistenten, automatisierte Terminbuchung, SMS Erinnerungen und KI-Infrastruktur.",
+    "description": "Wir automatisieren Kundenkommunikation für Unternehmen: KI-Telefonassistenten, automatisierte Terminbuchung und Erinnerungen.",
     "telephone": "+43 676 4431121",
     "email": "info@ayvaz.at",
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "AT"
-    },
-    "sameAs": [],
+    "address": { "@type": "PostalAddress", "addressCountry": "AT" },
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+43 676 4431121",
       "contactType": "sales",
       "availableLanguage": ["German"]
-    }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Ayvaz Automations",
-    "url": "https://www.ayvaz.at",
-    "description": "Weniger Telefonate. Weniger Verwaltungsaufwand. Mehr Zeit für Ihr Kerngeschäft.",
-    "inLanguage": "de"
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "AI Automation",
-    "provider": {
-      "@type": "Organization",
-      "name": "Ayvaz Automations"
-    },
-    "name": "KI-Automatisierung für Unternehmen",
-    "description": "Voice AI Telefonassistenten, automatisierte Terminbuchung, SMS Erinnerungen und automatisierte Verwaltungsprozesse für Unternehmen.",
-    "areaServed": {
-      "@type": "Country",
-      "name": "Austria"
-    },
-    "availableChannel": {
-      "@type": "ServiceChannel",
-      "servicePhone": {
-        "@type": "ContactPoint",
-        "telephone": "+43 676 4431121"
-      },
-      "serviceUrl": "https://www.ayvaz.at"
     }
   }
   </script>
@@ -79,34 +40,13 @@
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
           colors: {
             brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              200: '#c7d2fe',
-              300: '#a5b4fc',
-              400: '#818cf8',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
-              800: '#3730a3',
-              900: '#312e81',
+              400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
             },
             dark: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              200: '#e2e8f0',
-              300: '#cbd5e1',
-              400: '#94a3b8',
-              500: '#64748b',
-              600: '#475569',
-              700: '#334155',
-              800: '#1e293b',
-              900: '#0f172a',
-              950: '#020617',
+              800: '#1e293b', 900: '#0f172a', 950: '#020617',
             }
           }
         }
@@ -124,7 +64,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Gradient text */
     .gradient-text {
       background: linear-gradient(135deg, #818cf8, #6366f1, #a78bfa);
       -webkit-background-clip: text;
@@ -132,92 +71,27 @@
       background-clip: text;
     }
 
-    /* Hero background animation */
-    .hero-grid {
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(99, 102, 241, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
-      background-size: 60px 60px;
-      mask-image: radial-gradient(ellipse at 50% 50%, black 20%, transparent 70%);
-      -webkit-mask-image: radial-gradient(ellipse at 50% 50%, black 20%, transparent 70%);
-    }
-
     .hero-glow {
       position: absolute;
       top: -20%;
       left: 50%;
       transform: translateX(-50%);
-      width: 800px;
+      width: 900px;
       height: 600px;
-      background: radial-gradient(ellipse, rgba(99, 102, 241, 0.15) 0%, rgba(99, 102, 241, 0.05) 40%, transparent 70%);
+      background: radial-gradient(ellipse, rgba(99, 102, 241, 0.12) 0%, rgba(99, 102, 241, 0.04) 40%, transparent 70%);
       pointer-events: none;
     }
 
-    .hero-glow-2 {
-      position: absolute;
-      bottom: -10%;
-      right: -10%;
-      width: 500px;
-      height: 500px;
-      background: radial-gradient(circle, rgba(167, 139, 250, 0.08) 0%, transparent 60%);
-      pointer-events: none;
-    }
-
-    /* Floating orbs */
-    @keyframes float {
-      0%, 100% { transform: translateY(0px) rotate(0deg); }
-      33% { transform: translateY(-20px) rotate(2deg); }
-      66% { transform: translateY(10px) rotate(-1deg); }
-    }
-
-    .orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(40px);
-      animation: float 8s ease-in-out infinite;
-      pointer-events: none;
-    }
-
-    .orb-1 {
-      width: 300px; height: 300px;
-      top: 10%; left: 10%;
-      background: rgba(99, 102, 241, 0.06);
-      animation-delay: 0s;
-    }
-
-    .orb-2 {
-      width: 200px; height: 200px;
-      top: 60%; right: 15%;
-      background: rgba(167, 139, 250, 0.05);
-      animation-delay: -3s;
-    }
-
-    .orb-3 {
-      width: 250px; height: 250px;
-      bottom: 20%; left: 20%;
-      background: rgba(129, 140, 248, 0.04);
-      animation-delay: -5s;
-    }
-
-    /* Scroll animations */
     .fade-up {
       opacity: 0;
       transform: translateY(30px);
       transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .fade-up.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
     .fade-up-delay-1 { transition-delay: 0.1s; }
     .fade-up-delay-2 { transition-delay: 0.2s; }
     .fade-up-delay-3 { transition-delay: 0.3s; }
-    .fade-up-delay-4 { transition-delay: 0.4s; }
 
-    /* Card hover effects */
     .card-hover {
       transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
     }
@@ -227,11 +101,7 @@
       border-color: rgba(99, 102, 241, 0.3);
     }
 
-    /* CTA button glow */
-    .btn-glow {
-      position: relative;
-      overflow: hidden;
-    }
+    .btn-glow { position: relative; overflow: hidden; }
     .btn-glow::after {
       content: '';
       position: absolute;
@@ -243,71 +113,33 @@
       transition: opacity 0.3s ease;
       filter: blur(12px);
     }
-    .btn-glow:hover::after {
-      opacity: 0.6;
-    }
+    .btn-glow:hover::after { opacity: 0.6; }
 
-    /* Flow diagram connector line */
-    .flow-line {
-      position: relative;
-    }
-    .flow-line::after {
-      content: '';
-      position: absolute;
-      left: 50%;
-      bottom: -32px;
-      width: 2px;
-      height: 32px;
-      background: linear-gradient(to bottom, #6366f1, rgba(99, 102, 241, 0.2));
-      transform: translateX(-50%);
-    }
-    .flow-line:last-child::after {
-      display: none;
-    }
-
-    /* Mobile flow line */
-    @media (max-width: 768px) {
-      .flow-line::after {
-        bottom: -24px;
-        height: 24px;
-      }
-    }
-
-    /* Stat counter animation */
-    @keyframes countUp {
-      from { opacity: 0; transform: scale(0.5); }
-      to { opacity: 1; transform: scale(1); }
-    }
-
-    /* Subtle border glow */
     .border-glow {
       border: 1px solid rgba(99, 102, 241, 0.1);
       background: rgba(15, 23, 42, 0.6);
       backdrop-filter: blur(10px);
     }
 
-    /* Header blur */
     .header-blur {
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
     }
 
-    /* Mobile nav */
     .mobile-nav {
       transform: translateX(100%);
       transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .mobile-nav.open {
-      transform: translateX(0);
-    }
+    .mobile-nav.open { transform: translateX(0); }
 
-    /* Smooth section divider */
     .section-divider {
       height: 1px;
       background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.2), transparent);
     }
 
-    /* Pulse animation for phone icon */
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+
     @keyframes pulse-ring {
       0% { transform: scale(1); opacity: 0.8; }
       100% { transform: scale(1.5); opacity: 0; }
@@ -320,16 +152,11 @@
       border: 2px solid #6366f1;
       animation: pulse-ring 2s ease-out infinite;
     }
-
-    /* Diagram step number glow */
-    .step-number {
-      box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
-    }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
+  <!-- ==================== HEADER ==================== -->
   <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
       <a href="#" class="text-xl font-bold text-white tracking-tight">
@@ -337,12 +164,11 @@
       </a>
       <nav class="hidden md:flex items-center gap-8">
         <a href="#problem" class="text-sm text-slate-400 hover:text-white transition-colors">Problem</a>
-        <a href="#solution" class="text-sm text-slate-400 hover:text-white transition-colors">Lösung</a>
+        <a href="#loesung" class="text-sm text-slate-400 hover:text-white transition-colors">Lösung</a>
+        <a href="#ergebnisse" class="text-sm text-slate-400 hover:text-white transition-colors">Ergebnisse</a>
         <a href="#ablauf" class="text-sm text-slate-400 hover:text-white transition-colors">Ablauf</a>
-        <a href="#fallstudie" class="text-sm text-slate-400 hover:text-white transition-colors">Fallstudie</a>
-        <a href="#dashboard" class="text-sm text-slate-400 hover:text-white transition-colors">Dashboard</a>
         <a href="#kontakt" class="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold rounded-lg transition-all btn-glow">
-          Kontakt
+          System live sehen
         </a>
       </nav>
       <button id="menuToggle" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Menü">
@@ -356,654 +182,531 @@
   <!-- Mobile Nav -->
   <div id="mobileNav" class="mobile-nav fixed inset-0 z-40 bg-dark-950/95 header-blur flex flex-col items-center justify-center gap-8 md:hidden">
     <a href="#problem" class="text-lg text-slate-300 hover:text-white transition-colors mobile-link">Problem</a>
-    <a href="#solution" class="text-lg text-slate-300 hover:text-white transition-colors mobile-link">Lösung</a>
+    <a href="#loesung" class="text-lg text-slate-300 hover:text-white transition-colors mobile-link">Lösung</a>
+    <a href="#ergebnisse" class="text-lg text-slate-300 hover:text-white transition-colors mobile-link">Ergebnisse</a>
     <a href="#ablauf" class="text-lg text-slate-300 hover:text-white transition-colors mobile-link">Ablauf</a>
-    <a href="#fallstudie" class="text-lg text-slate-300 hover:text-white transition-colors mobile-link">Fallstudie</a>
-    <a href="#dashboard" class="text-lg text-slate-300 hover:text-white transition-colors mobile-link">Dashboard</a>
-    <a href="#kontakt" class="inline-flex items-center gap-2 px-8 py-3 bg-indigo-600 text-white font-semibold rounded-lg mobile-link">Kontakt aufnehmen</a>
+    <a href="#kontakt" class="inline-flex items-center gap-2 px-8 py-3 bg-indigo-600 text-white font-semibold rounded-lg mobile-link">System live sehen</a>
   </div>
 
   <!-- ==================== HERO ==================== -->
-  <section class="relative min-h-screen flex items-center justify-center overflow-hidden" id="hero">
-    <div class="hero-grid"></div>
+  <section class="relative overflow-hidden" id="hero">
     <div class="hero-glow"></div>
-    <div class="hero-glow-2"></div>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
 
-    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center pt-20">
+    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center pt-32 sm:pt-36 lg:pt-40">
       <!-- Badge -->
       <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-indigo-500/20 bg-indigo-500/5 mb-8" style="animation: fadeInDown 0.8s ease 0.2s both;">
-        <span class="w-2 h-2 rounded-full bg-indigo-400 animate-pulse"></span>
-        <span class="text-sm text-indigo-300 font-medium">AI-Automatisierung für Unternehmen</span>
+        <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+        <span class="text-sm text-slate-300 font-medium">Für Unternehmen mit Kundenanfragen und Terminen</span>
       </div>
 
       <!-- Headline -->
-      <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6" style="animation: fadeInUp 0.8s ease 0.4s both;">
-        Automatisieren Sie<br>
-        Ihr Unternehmen <span class="gradient-text">mit KI</span>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6" style="animation: fadeInUp 0.8s ease 0.4s both;">
+        Wir automatisieren Ihre<br>
+        Terminbuchung, Anrufe und<br>
+        <span class="gradient-text">Kundenkommunikation</span>
       </h1>
 
       <!-- Subheadline -->
       <p class="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto mb-10 font-light leading-relaxed" style="animation: fadeInUp 0.8s ease 0.6s both;">
-        Weniger Telefonate. Weniger Verwaltungsaufwand.<br class="hidden sm:block">
-        Mehr Zeit für Ihr Kerngeschäft.
+        Unsere KI übernimmt Anrufe, bucht Termine automatisch<br class="hidden sm:block">
+        und reduziert No-Shows – vollständig integriert in Ihr System.
       </p>
 
       <!-- CTA Buttons -->
       <div class="flex flex-col sm:flex-row gap-4 justify-center" style="animation: fadeInUp 0.8s ease 0.8s both;">
-        <a href="tel:+436764431121" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-base">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-          Jetzt anrufen
+        <a href="#kontakt" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-base">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"/></svg>
+          System live sehen
         </a>
         <a href="#kontakt" class="inline-flex items-center justify-center gap-3 px-8 py-4 border border-slate-500/60 hover:border-indigo-400/70 text-white font-semibold rounded-xl transition-all hover:bg-white/5 text-base">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
-          Kontakt aufnehmen
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          In 15 Minuten verstehen
         </a>
       </div>
 
-      <!-- Trust indicators -->
-      <div class="mt-16 flex items-center justify-center gap-8 text-sm text-slate-500" style="animation: fadeInUp 0.8s ease 1s both;">
+      <!-- Audio Demo — Glass Design -->
+      <div class="mt-12 max-w-md mx-auto" style="animation: fadeInUp 0.8s ease 0.9s both;">
+        <div class="rounded-2xl p-5" style="background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.08); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.05);">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0" style="background: rgba(99, 102, 241, 0.15); backdrop-filter: blur(8px);">
+              <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/></svg>
+            </div>
+            <p class="text-sm text-slate-300 font-medium">So klingt unsere KI am Telefon:</p>
+          </div>
+          <audio id="demoAudio" class="hidden" preload="none">
+            <source src="demo-greeting.m4a" type="audio/mp4">
+          </audio>
+          <button id="audioPlayBtn" onclick="toggleAudio()" class="w-full flex items-center gap-4 px-4 py-3 rounded-xl transition-colors group cursor-pointer" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);" onmouseover="this.style.background='rgba(255,255,255,0.06)'" onmouseout="this.style.background='rgba(255,255,255,0.03)'">
+            <div class="w-10 h-10 rounded-full bg-indigo-600 flex items-center justify-center flex-shrink-0 group-hover:bg-indigo-500 transition-colors">
+              <svg id="playIcon" class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+              <svg id="pauseIcon" class="w-5 h-5 text-white hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </div>
+            <div class="flex-1 text-left">
+              <p class="text-sm text-white font-medium">Beispiel-Anruf anhören</p>
+              <p class="text-xs text-slate-500">KI-Terminbuchung in Echtzeit</p>
+            </div>
+            <span id="audioDuration" class="text-xs text-slate-500 font-mono">0:00</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Trust line -->
+      <div class="mt-10 mb-24 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-slate-500" style="animation: fadeInUp 0.8s ease 1s both;">
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-indigo-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
-          Kostenlose Beratung
+          <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+          Keine Einrichtungsgebühr
         </div>
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-indigo-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
-          Individuelle Lösungen
+          <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+          In Ihre Systeme integriert
         </div>
-        <div class="hidden sm:flex items-center gap-2">
-          <svg class="w-4 h-4 text-indigo-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
           DSGVO-konform
         </div>
       </div>
     </div>
-
-    <!-- Scroll indicator -->
-    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-slate-500 text-xs tracking-widest uppercase" style="animation: fadeInUp 0.8s ease 1.2s both;">
-      <span>Scroll</span>
-      <div class="w-px h-8 bg-gradient-to-b from-indigo-500 to-transparent animate-pulse"></div>
-    </div>
   </section>
 
-  <!-- Divider -->
   <div class="section-divider"></div>
 
   <!-- ==================== PROBLEM ==================== -->
   <section class="py-24 lg:py-32 relative" id="problem">
-    <div class="orb orb-3"></div>
-    <div class="max-w-7xl mx-auto px-6">
+    <div class="max-w-5xl mx-auto px-6">
       <div class="text-center mb-16 fade-up">
-        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Das Problem</p>
+        <p class="text-sm font-semibold text-red-400 tracking-wide uppercase mb-4">Das kostet Sie Geld</p>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-          Zeitverlust durch Telefonate<br class="hidden sm:block"> und Administration
+          Jeden Tag gehen Kunden verloren.<br class="hidden sm:block"> Nicht wegen Ihrem Angebot –<br class="hidden sm:block"> sondern weil <span class="text-red-400">niemand abhebt.</span>
         </h2>
-        <p class="mt-4 text-lg text-slate-400 max-w-2xl mx-auto">
-          Viele Unternehmen verlieren täglich wertvolle Stunden durch manuelle Prozesse, die längst automatisiert sein könnten.
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Pain 1 -->
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 card-hover">
+          <div class="text-4xl font-extrabold text-red-400/80 mb-4">62%</div>
+          <h3 class="text-lg font-semibold text-white mb-3">der Anrufe werden nicht beantwortet</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Während Ihr Team arbeitet, mit Kunden spricht oder in der Pause ist, klingelt das Telefon ins Leere. Jeder verpasste Anruf ist ein verlorener Kunde.</p>
+        </div>
+
+        <!-- Pain 2 -->
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 card-hover">
+          <div class="text-4xl font-extrabold text-red-400/80 mb-4">3+ Std.</div>
+          <h3 class="text-lg font-semibold text-white mb-3">pro Tag für Telefonate und Terminplanung</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Anrufe entgegennehmen, Termine koordinieren, Erinnerungen verschicken. Das ist keine produktive Arbeit – das ist Verwaltung, die Ihr Team ausbremst.</p>
+        </div>
+
+        <!-- Pain 3 -->
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-8 card-hover">
+          <div class="text-4xl font-extrabold text-red-400/80 mb-4">30%</div>
+          <h3 class="text-lg font-semibold text-white mb-3">der Termine werden nicht eingehalten</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Ohne automatische Erinnerungen vergessen Kunden ihre Termine. Das Ergebnis: leere Zeitfenster, verlorener Umsatz, frustrierte Mitarbeiter.</p>
+        </div>
+      </div>
+
+      <!-- Transition statement -->
+      <div class="fade-up mt-16 text-center">
+        <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+          Wenn Sie diese Probleme kennen, gibt es eine Lösung – und sie ist einfacher als Sie denken.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== SOLUTION ==================== -->
+  <section class="py-24 lg:py-32 relative" id="loesung">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-16 fade-up">
+        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Was wir für Sie tun</p>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+          Wir automatisieren Ihre<br class="hidden sm:block"> <span class="gradient-text">Kundenkommunikation</span>
+        </h2>
+        <p class="mt-6 text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+          Unser System übernimmt die Aufgaben, die Ihr Team jeden Tag Zeit kosten: Anrufe beantworten, Termine buchen und Kunden erinnern – rund um die Uhr, ohne Pause.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Card 1 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-red-500/10 flex items-center justify-center mb-5">
-            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Solution 1 -->
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 card-hover">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
           </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Zu viele Telefonate</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Ständig klingelt das Telefon. Jeder Anruf unterbricht den Arbeitsfluss und kostet wertvolle Minuten.</p>
+          <h3 class="text-xl font-semibold text-white mb-3">KI beantwortet Ihre Anrufe</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Jeder Anruf wird sofort angenommen – 24/7. Die KI begrüßt Ihre Kunden, beantwortet Fragen und leitet wichtige Gespräche an Sie weiter.</p>
         </div>
 
-        <!-- Card 2 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center mb-5">
-            <svg class="w-6 h-6 text-orange-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+        <!-- Solution 2 -->
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 card-hover">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
           </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Manuelle Terminverwaltung</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Termine werden per Telefon oder Zettel verwaltet. Doppelbuchungen und Vergessene Termine sind die Folge.</p>
+          <h3 class="text-xl font-semibold text-white mb-3">Termine werden automatisch gebucht</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Die KI prüft Ihre Verfügbarkeit und bucht Termine direkt in Ihren Kalender – ohne Rückrufe, ohne Wartezeiten für Ihre Kunden.</p>
         </div>
 
-        <!-- Card 3 -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-yellow-500/10 flex items-center justify-center mb-5">
-            <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <!-- Solution 3 -->
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-8 card-hover">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"/></svg>
           </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Administration kostet Zeit</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Verwaltungsaufgaben fressen Stunden, die besser in Ihr Kerngeschäft investiert werden sollten.</p>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="fade-up fade-up-delay-4 border-glow rounded-2xl p-6 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center mb-5">
-            <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Ständige Unterbrechungen</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Mitarbeiter werden permanent unterbrochen und können sich nicht auf ihre eigentliche Arbeit konzentrieren.</p>
+          <h3 class="text-xl font-semibold text-white mb-3">Erinnerungen reduzieren No-Shows</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Automatische SMS vor jedem Termin. Ihre Kunden erscheinen zuverlässig – und Ihre Zeitfenster bleiben gefüllt.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Divider -->
   <div class="section-divider"></div>
 
-  <!-- ==================== SOLUTION ==================== -->
-  <section class="py-24 lg:py-32 relative" id="solution">
-    <div class="max-w-7xl mx-auto px-6">
+  <!-- ==================== KONTROLLE / SICHERHEIT ==================== -->
+  <section class="py-24 lg:py-32 relative" id="kontrolle">
+    <div class="max-w-5xl mx-auto px-6">
       <div class="text-center mb-16 fade-up">
-        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Die Lösung</p>
+        <p class="text-sm font-semibold text-green-400 tracking-wide uppercase mb-4">Kein Risiko</p>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-          AI Automationen für<br class="hidden sm:block"> <span class="gradient-text">moderne Unternehmen</span>
+          Volle Kontrolle.<br class="hidden sm:block"> <span class="gradient-text">Null Risiko.</span>
         </h2>
-        <p class="mt-4 text-lg text-slate-400 max-w-2xl mx-auto">
-          Wir entwickeln maßgeschneiderte KI-Lösungen, die Ihre Geschäftsprozesse automatisieren und Ihnen den Rücken freihalten.
+        <p class="mt-6 text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+          Die KI arbeitet für Sie – aber Sie behalten jederzeit die Kontrolle. Jeder Schritt ist abgesichert.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Feature 1 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 flex items-center justify-center mb-6 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/></svg>
+        <!-- Control 1: Weiterleitung -->
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-7 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"/></svg>
           </div>
-          <h3 class="text-xl font-semibold text-white mb-3">Voice AI Telefonassistent</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Ein KI-Assistent nimmt Ihre Anrufe entgegen, beantwortet Fragen und leitet wichtige Gespräche weiter – rund um die Uhr.</p>
+          <h3 class="text-base font-semibold text-white mb-2">Sofortige Weiterleitung</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Versteht die KI etwas nicht? Der Anruf wird sofort an einen echten Mitarbeiter weitergeleitet. Kein Kunde bleibt hängen.</p>
         </div>
 
-        <!-- Feature 2 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 flex items-center justify-center mb-6 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5m-9-6h.008v.008H12v-.008zM12 15h.008v.008H12V15zm0 2.25h.008v.008H12v-.008zM9.75 15h.008v.008H9.75V15zm0 2.25h.008v.008H9.75v-.008zM7.5 15h.008v.008H7.5V15zm0 2.25h.008v.008H7.5v-.008zm6.75-4.5h.008v.008h-.008v-.008zm0 2.25h.008v.008h-.008V15zm0 2.25h.008v.008h-.008v-.008zm2.25-4.5h.008v.008H16.5v-.008zm0 2.25h.008v.008H16.5V15z"/></svg>
+        <!-- Control 2: Kalenderabgleich -->
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-7 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           </div>
-          <h3 class="text-xl font-semibold text-white mb-3">Automatisierte Terminbuchung</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Kunden buchen Termine automatisch – ohne dass Sie zum Hörer greifen müssen. Direkt in Ihren Kalender integriert.</p>
+          <h3 class="text-base font-semibold text-white mb-2">Keine Doppelbuchungen</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Echtzeit-Kalenderabgleich bei jeder Buchung. Die KI sieht Ihre aktuelle Verfügbarkeit und bucht nur freie Slots.</p>
         </div>
 
-        <!-- Feature 3 -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 flex items-center justify-center mb-6 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+        <!-- Control 3: Rufnummer-Erkennung -->
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-7 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 9h3.75M15 12h3.75M15 15h3.75M4.5 19.5h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5zm6-10.125a1.875 1.875 0 11-3.75 0 1.875 1.875 0 013.75 0zm1.294 6.336a6.721 6.721 0 01-3.17.789 6.721 6.721 0 01-3.168-.789 3.376 3.376 0 016.338 0z"/></svg>
           </div>
-          <h3 class="text-xl font-semibold text-white mb-3">SMS Erinnerungen</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Automatische SMS-Erinnerungen vor jedem Termin. Weniger No-Shows, zufriedenere Kunden.</p>
+          <h3 class="text-base font-semibold text-white mb-2">Erkennung per Rufnummer</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Anrufer werden automatisch über ihre Telefonnummer erkannt – nicht über ihren Namen. Schneller, sicherer, reibungsloser.</p>
         </div>
 
-        <!-- Feature 4 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 flex items-center justify-center mb-6 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <!-- Control 4: Zusammenfassung -->
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-7 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
           </div>
-          <h3 class="text-xl font-semibold text-white mb-3">Automatisierte Verwaltung</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Administrative Prozesse werden automatisiert – von der Kundenkommunikation bis zur internen Organisation.</p>
+          <h3 class="text-base font-semibold text-white mb-2">Zusammenfassung per E-Mail</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Nach jedem Anruf erhalten Sie automatisch eine Zusammenfassung per E-Mail. Sie wissen immer, was besprochen wurde.</p>
         </div>
 
-        <!-- Feature 5 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 card-hover group md:col-span-2 lg:col-span-2">
-          <div class="flex flex-col sm:flex-row gap-6">
-            <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 flex items-center justify-center flex-shrink-0 group-hover:bg-indigo-500/20 transition-colors">
-              <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959v0a.64.64 0 01-.657.643 48.491 48.491 0 01-4.163-.3c.186 1.613.293 3.25.315 4.907a.656.656 0 01-.658.663v0c-.355 0-.676-.186-.959-.401a1.647 1.647 0 00-1.003-.349c-1.036 0-1.875 1.007-1.875 2.25s.84 2.25 1.875 2.25c.369 0 .713-.128 1.003-.349.283-.215.604-.401.959-.401v0c.31 0 .555.26.532.57a48.039 48.039 0 01-.642 5.056c1.518.19 3.058.309 4.616.354a.64.64 0 00.657-.643v0c0-.355-.186-.676-.401-.959a1.647 1.647 0 01-.349-1.003c0-1.035 1.008-1.875 2.25-1.875 1.243 0 2.25.84 2.25 1.875 0 .369-.128.713-.349 1.003-.215.283-.4.604-.4.959v0c0 .333.277.599.61.58a48.1 48.1 0 005.427-.63 48.05 48.05 0 00.582-4.717.532.532 0 00-.533-.57v0c-.355 0-.676.186-.959.401-.29.221-.634.349-1.003.349-1.035 0-1.875-1.007-1.875-2.25s.84-2.25 1.875-2.25c.37 0 .713.128 1.003.349.283.215.604.401.959.401v0a.656.656 0 00.658-.663 48.422 48.422 0 00-.37-5.36c-1.886.342-3.81.574-5.766.689a.578.578 0 01-.61-.58v0z"/></svg>
-            </div>
-            <div>
-              <h3 class="text-xl font-semibold text-white mb-3">Integration in bestehende Systeme</h3>
-              <p class="text-slate-400 text-sm leading-relaxed max-w-xl">Unsere Lösungen integrieren sich nahtlos in Ihre bestehende Software-Landschaft. Egal ob CRM, Kalender oder Buchhaltung – wir verbinden alles zu einem effizienten Workflow.</p>
-            </div>
+        <!-- Control 5: No-Show Schutz -->
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-7 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
           </div>
+          <h3 class="text-base font-semibold text-white mb-2">Zweistufiger No-Show Schutz</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Ihre Kunden werden zweimal erinnert: 24 Stunden und 2 Stunden vor dem Termin. Die No-Show-Rate sinkt drastisch.</p>
+        </div>
+
+        <!-- Control 6: DSGVO -->
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-7 card-hover">
+          <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+          </div>
+          <h3 class="text-base font-semibold text-white mb-2">DSGVO-konform</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Europäische Server. Fertiger AVV-Vertrag. Ihre Daten und die Ihrer Kunden sind jederzeit geschützt.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Divider -->
   <div class="section-divider"></div>
 
-  <!-- ==================== AUTOMATION FLOW ==================== -->
-  <section class="py-24 lg:py-32 relative overflow-hidden" id="ablauf">
-    <div class="orb orb-1" style="top: 30%; right: 5%;"></div>
-    <div class="max-w-4xl mx-auto px-6">
+  <!-- ==================== RESULTS / BENEFITS ==================== -->
+  <section class="py-24 lg:py-32 relative" id="ergebnisse">
+    <div class="max-w-5xl mx-auto px-6">
       <div class="text-center mb-16 fade-up">
-        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">So funktioniert's</p>
+        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Was sich ändert</p>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-          Der Automatisierungs-<span class="gradient-text">Ablauf</span>
+          Weniger Aufwand. Mehr Kunden.<br class="hidden sm:block"> <span class="gradient-text">Messbare Ergebnisse.</span>
         </h2>
-        <p class="mt-4 text-lg text-slate-400 max-w-2xl mx-auto">
-          Von Anruf bis Erinnerung – alles läuft automatisch.
-        </p>
       </div>
 
-      <!-- Flow Steps -->
-      <div class="space-y-16">
+      <!-- Before / After comparison -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+        <!-- BEFORE -->
+        <div class="fade-up border-glow rounded-2xl p-8">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-lg bg-red-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-red-400">Ohne Automatisierung</h3>
+          </div>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3 text-slate-400 text-sm">
+              <svg class="w-5 h-5 text-red-400/60 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+              Verpasste Anrufe = verlorene Kunden
+            </li>
+            <li class="flex items-start gap-3 text-slate-400 text-sm">
+              <svg class="w-5 h-5 text-red-400/60 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+              Stundenlange Telefonate für Terminplanung
+            </li>
+            <li class="flex items-start gap-3 text-slate-400 text-sm">
+              <svg class="w-5 h-5 text-red-400/60 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+              No-Shows und leere Zeitfenster
+            </li>
+            <li class="flex items-start gap-3 text-slate-400 text-sm">
+              <svg class="w-5 h-5 text-red-400/60 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+              Team ständig unterbrochen
+            </li>
+          </ul>
+        </div>
+
+        <!-- AFTER -->
+        <div class="fade-up fade-up-delay-1 rounded-2xl p-8 relative overflow-hidden" style="border: 1px solid rgba(99, 102, 241, 0.2); background: rgba(99, 102, 241, 0.03);">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-green-400">Mit Ayvaz Automations</h3>
+          </div>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3 text-slate-300 text-sm">
+              <svg class="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+              Jeder Anruf wird sofort angenommen – 24/7
+            </li>
+            <li class="flex items-start gap-3 text-slate-300 text-sm">
+              <svg class="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+              Termine buchen sich von allein
+            </li>
+            <li class="flex items-start gap-3 text-slate-300 text-sm">
+              <svg class="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+              No-Shows sinken durch automatische Erinnerungen
+            </li>
+            <li class="flex items-start gap-3 text-slate-300 text-sm">
+              <svg class="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+              Ihr Team konzentriert sich auf das Wesentliche
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="fade-up grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="text-center p-8 rounded-2xl border-glow">
+          <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">40%</div>
+          <p class="text-slate-400 text-sm">weniger Telefonzeit<br>für Ihr Team</p>
+        </div>
+        <div class="text-center p-8 rounded-2xl border-glow">
+          <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">25%</div>
+          <p class="text-slate-400 text-sm">weniger No-Shows<br>durch Erinnerungen</p>
+        </div>
+        <div class="text-center p-8 rounded-2xl border-glow">
+          <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">100%</div>
+          <p class="text-slate-400 text-sm">der Anrufe beantwortet<br>auch nachts und am Wochenende</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== HOW IT WORKS ==================== -->
+  <section class="py-24 lg:py-32 relative" id="ablauf">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-16 fade-up">
+        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">So einfach geht's</p>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+          In 3 Schritten zur<br class="hidden sm:block"> <span class="gradient-text">automatisierten Kommunikation</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         <!-- Step 1 -->
-        <div class="fade-up flex items-start gap-6 flow-line">
-          <div class="flex-shrink-0 relative">
-            <div class="w-14 h-14 rounded-2xl bg-indigo-600 flex items-center justify-center step-number">
-              <span class="text-lg font-bold text-white">1</span>
-            </div>
+        <div class="fade-up fade-up-delay-1 text-center">
+          <div class="w-16 h-16 rounded-2xl bg-indigo-600 flex items-center justify-center mx-auto mb-6" style="box-shadow: 0 0 30px rgba(99, 102, 241, 0.3);">
+            <span class="text-2xl font-bold text-white">1</span>
           </div>
-          <div class="border-glow rounded-2xl p-6 flex-1">
-            <div class="flex items-center gap-3 mb-2">
-              <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-              <h3 class="text-lg font-semibold text-white">Kunde ruft an</h3>
-            </div>
-            <p class="text-slate-400 text-sm">Ein Kunde ruft in Ihrem Unternehmen an – zu jeder Tageszeit.</p>
-          </div>
+          <h3 class="text-lg font-semibold text-white mb-3">Gespräch</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Wir besprechen Ihre Abläufe und zeigen Ihnen in 15 Minuten, wie die Automatisierung bei Ihnen aussehen würde.</p>
         </div>
 
         <!-- Step 2 -->
-        <div class="fade-up fade-up-delay-1 flex items-start gap-6 flow-line">
-          <div class="flex-shrink-0">
-            <div class="w-14 h-14 rounded-2xl bg-indigo-600 flex items-center justify-center step-number">
-              <span class="text-lg font-bold text-white">2</span>
-            </div>
+        <div class="fade-up fade-up-delay-2 text-center">
+          <div class="w-16 h-16 rounded-2xl bg-indigo-600 flex items-center justify-center mx-auto mb-6" style="box-shadow: 0 0 30px rgba(99, 102, 241, 0.3);">
+            <span class="text-2xl font-bold text-white">2</span>
           </div>
-          <div class="border-glow rounded-2xl p-6 flex-1">
-            <div class="flex items-center gap-3 mb-2">
-              <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z"/></svg>
-              <h3 class="text-lg font-semibold text-white">Voice AI nimmt den Anruf entgegen</h3>
-            </div>
-            <p class="text-slate-400 text-sm">Unser KI-Telefonassistent begrüßt den Kunden, beantwortet Fragen und erfasst den Terminwunsch.</p>
-          </div>
+          <h3 class="text-lg font-semibold text-white mb-3">Einrichtung</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Wir richten alles für Sie ein – angepasst an Ihr Unternehmen, Ihre Sprache und Ihre bestehenden Systeme.</p>
         </div>
 
         <!-- Step 3 -->
-        <div class="fade-up fade-up-delay-2 flex items-start gap-6 flow-line">
-          <div class="flex-shrink-0">
-            <div class="w-14 h-14 rounded-2xl bg-indigo-600 flex items-center justify-center step-number">
-              <span class="text-lg font-bold text-white">3</span>
-            </div>
+        <div class="fade-up fade-up-delay-3 text-center">
+          <div class="w-16 h-16 rounded-2xl bg-indigo-600 flex items-center justify-center mx-auto mb-6" style="box-shadow: 0 0 30px rgba(99, 102, 241, 0.3);">
+            <span class="text-2xl font-bold text-white">3</span>
           </div>
-          <div class="border-glow rounded-2xl p-6 flex-1">
-            <div class="flex items-center gap-3 mb-2">
-              <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-              <h3 class="text-lg font-semibold text-white">Termin wird automatisch gebucht</h3>
-            </div>
-            <p class="text-slate-400 text-sm">Der Termin wird direkt in Ihren Kalender eingetragen – ohne manuellen Aufwand.</p>
-          </div>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="fade-up fade-up-delay-3 flex items-start gap-6 flow-line">
-          <div class="flex-shrink-0">
-            <div class="w-14 h-14 rounded-2xl bg-indigo-600 flex items-center justify-center step-number">
-              <span class="text-lg font-bold text-white">4</span>
-            </div>
-          </div>
-          <div class="border-glow rounded-2xl p-6 flex-1">
-            <div class="flex items-center gap-3 mb-2">
-              <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
-              <h3 class="text-lg font-semibold text-white">Bestätigungs-SMS an den Kunden</h3>
-            </div>
-            <p class="text-slate-400 text-sm">Der Kunde erhält sofort eine SMS mit allen Termindetails als Bestätigung.</p>
-          </div>
-        </div>
-
-        <!-- Step 5 -->
-        <div class="fade-up fade-up-delay-4 flex items-start gap-6">
-          <div class="flex-shrink-0">
-            <div class="w-14 h-14 rounded-2xl bg-indigo-600 flex items-center justify-center step-number">
-              <span class="text-lg font-bold text-white">5</span>
-            </div>
-          </div>
-          <div class="border-glow rounded-2xl p-6 flex-1">
-            <div class="flex items-center gap-3 mb-2">
-              <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"/></svg>
-              <h3 class="text-lg font-semibold text-white">Erinnerung vor dem Termin</h3>
-            </div>
-            <p class="text-slate-400 text-sm">Eine automatische Erinnerung wird vor dem Termin gesendet – so wird kein Termin vergessen.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Divider -->
-  <div class="section-divider"></div>
-
-  <!-- ==================== CASE STUDY ==================== -->
-  <section class="py-24 lg:py-32 relative" id="fallstudie">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center mb-16 fade-up">
-        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Fallstudie</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-          Ergebnisse aus der <span class="gradient-text">Praxis</span>
-        </h2>
-      </div>
-
-      <div class="fade-up max-w-4xl mx-auto">
-        <div class="border-glow rounded-3xl p-8 sm:p-12 relative overflow-hidden">
-          <!-- Background accent -->
-          <div class="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-
-          <div class="relative">
-            <!-- Label -->
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 mb-6">
-              <span class="text-xs font-semibold text-indigo-300 uppercase tracking-wider">Friseursalon – Beispielprojekt</span>
-            </div>
-
-            <h3 class="text-2xl sm:text-3xl font-bold text-white mb-3">AI-Automatisierung für einen Friseursalon</h3>
-            <p class="text-slate-400 mb-10 max-w-2xl">
-              Ein Friseursalon hat durch unsere KI-Automatisierung seinen telefonischen Aufwand drastisch reduziert und gleichzeitig die Kundenzufriedenheit gesteigert.
-            </p>
-
-            <!-- Stats -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              <div class="text-center p-6 rounded-2xl bg-white/[0.02] border border-white/[0.05]">
-                <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">40%</div>
-                <p class="text-slate-400 text-sm font-medium">weniger Telefonzeit</p>
-              </div>
-              <div class="text-center p-6 rounded-2xl bg-white/[0.02] border border-white/[0.05]">
-                <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">25%</div>
-                <p class="text-slate-400 text-sm font-medium">weniger No-Shows</p>
-              </div>
-              <div class="text-center p-6 rounded-2xl bg-white/[0.02] border border-white/[0.05]">
-                <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">30%</div>
-                <p class="text-slate-400 text-sm font-medium">mehr Termine</p>
-              </div>
-            </div>
-
-            <!-- Features used -->
-            <div class="mt-10 pt-8 border-t border-white/[0.05]">
-              <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-4">Eingesetzte Lösungen</p>
-              <div class="flex flex-wrap gap-3">
-                <span class="px-4 py-2 rounded-lg bg-indigo-500/10 text-indigo-300 text-sm font-medium">Voice AI Assistent</span>
-                <span class="px-4 py-2 rounded-lg bg-indigo-500/10 text-indigo-300 text-sm font-medium">Terminbuchung</span>
-                <span class="px-4 py-2 rounded-lg bg-indigo-500/10 text-indigo-300 text-sm font-medium">SMS Erinnerungen</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Divider -->
-  <div class="section-divider"></div>
-
-  <!-- ==================== DASHBOARD ==================== -->
-  <section class="py-24 lg:py-32 relative overflow-hidden" id="dashboard">
-    <div class="orb orb-2" style="top: 10%; left: -5%;"></div>
-    <div class="max-w-7xl mx-auto px-6">
-      <!-- Section Header -->
-      <div class="text-center mb-16 fade-up">
-        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Dashboard</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-3">
-          Ihr persönliches <span class="gradient-text">AI Reception Dashboard</span>
-        </h2>
-        <p class="text-xl sm:text-2xl font-semibold text-slate-300 mb-4">
-          Volle Transparenz über Ihre Automationen
-        </p>
-        <p class="text-lg text-slate-400 max-w-3xl mx-auto">
-          Behalten Sie jederzeit den Überblick über alle automatisierten Prozesse. Unser Dashboard zeigt Ihnen genau, wie viele Anrufe Ihre KI übernommen hat, wie viele Termine automatisch gebucht wurden und wie viel Zeit Ihr Team spart.
-        </p>
-      </div>
-
-      <!-- Dashboard Preview -->
-      <div class="fade-up mb-20 max-w-5xl mx-auto">
-        <div class="rounded-2xl shadow-xl border border-white/10 bg-dark-900/50 backdrop-blur-sm overflow-hidden">
-          <!-- Mock Dashboard Header -->
-          <div class="flex items-center gap-2 px-6 py-4 border-b border-white/[0.05] bg-white/[0.02]">
-            <div class="w-3 h-3 rounded-full bg-red-500/60"></div>
-            <div class="w-3 h-3 rounded-full bg-yellow-500/60"></div>
-            <div class="w-3 h-3 rounded-full bg-green-500/60"></div>
-            <span class="ml-4 text-xs text-slate-500 font-mono">AI Reception Dashboard</span>
-          </div>
-          <!-- Mock Dashboard Content -->
-          <div class="p-8 sm:p-12">
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 mb-8">
-              <div class="bg-white/[0.03] rounded-xl p-4 border border-white/[0.05]">
-                <p class="text-xs text-slate-500 mb-1">Anrufe heute</p>
-                <p class="text-2xl sm:text-3xl font-bold gradient-text">47</p>
-                <p class="text-xs text-green-400 mt-1">+12% vs. gestern</p>
-              </div>
-              <div class="bg-white/[0.03] rounded-xl p-4 border border-white/[0.05]">
-                <p class="text-xs text-slate-500 mb-1">Termine gebucht</p>
-                <p class="text-2xl sm:text-3xl font-bold gradient-text">23</p>
-                <p class="text-xs text-green-400 mt-1">+8% vs. gestern</p>
-              </div>
-              <div class="bg-white/[0.03] rounded-xl p-4 border border-white/[0.05]">
-                <p class="text-xs text-slate-500 mb-1">Zeit gespart</p>
-                <p class="text-2xl sm:text-3xl font-bold gradient-text">4.2h</p>
-                <p class="text-xs text-green-400 mt-1">Heute eingespart</p>
-              </div>
-              <div class="bg-white/[0.03] rounded-xl p-4 border border-white/[0.05]">
-                <p class="text-xs text-slate-500 mb-1">AI-Quote</p>
-                <p class="text-2xl sm:text-3xl font-bold gradient-text">89%</p>
-                <p class="text-xs text-indigo-400 mt-1">Automatisiert</p>
-              </div>
-            </div>
-            <!-- Mock Chart Area -->
-            <div class="bg-white/[0.02] rounded-xl p-6 border border-white/[0.05]">
-              <div class="flex items-center justify-between mb-4">
-                <p class="text-sm text-slate-400 font-medium">Anrufe &mdash; letzte 7 Tage</p>
-                <div class="flex items-center gap-4 text-xs text-slate-500">
-                  <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-indigo-500"></span> AI</span>
-                  <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-slate-500"></span> Mitarbeiter</span>
-                </div>
-              </div>
-              <!-- Stylized bar chart -->
-              <div class="flex items-end gap-2 sm:gap-3" style="height: 128px;">
-                <div class="flex-1 flex flex-col items-end gap-1" style="height: 100%;">
-                  <div class="w-full rounded-t bg-indigo-500/60" style="height: 70px;"></div>
-                  <div class="w-full rounded-t bg-slate-600/40" style="height: 20px;"></div>
-                  <span class="text-[10px] text-slate-600 mt-auto">Mo</span>
-                </div>
-                <div class="flex-1 flex flex-col items-end gap-1" style="height: 100%;">
-                  <div class="w-full rounded-t bg-indigo-500/60" style="height: 85px;"></div>
-                  <div class="w-full rounded-t bg-slate-600/40" style="height: 15px;"></div>
-                  <span class="text-[10px] text-slate-600 mt-auto">Di</span>
-                </div>
-                <div class="flex-1 flex flex-col items-end gap-1" style="height: 100%;">
-                  <div class="w-full rounded-t bg-indigo-500/60" style="height: 60px;"></div>
-                  <div class="w-full rounded-t bg-slate-600/40" style="height: 25px;"></div>
-                  <span class="text-[10px] text-slate-600 mt-auto">Mi</span>
-                </div>
-                <div class="flex-1 flex flex-col items-end gap-1" style="height: 100%;">
-                  <div class="w-full rounded-t bg-indigo-500/60" style="height: 90px;"></div>
-                  <div class="w-full rounded-t bg-slate-600/40" style="height: 10px;"></div>
-                  <span class="text-[10px] text-slate-600 mt-auto">Do</span>
-                </div>
-                <div class="flex-1 flex flex-col items-end gap-1" style="height: 100%;">
-                  <div class="w-full rounded-t bg-indigo-500/60" style="height: 75px;"></div>
-                  <div class="w-full rounded-t bg-slate-600/40" style="height: 18px;"></div>
-                  <span class="text-[10px] text-slate-600 mt-auto">Fr</span>
-                </div>
-                <div class="flex-1 flex flex-col items-end gap-1" style="height: 100%;">
-                  <div class="w-full rounded-t bg-indigo-500/60" style="height: 45px;"></div>
-                  <div class="w-full rounded-t bg-slate-600/40" style="height: 12px;"></div>
-                  <span class="text-[10px] text-slate-600 mt-auto">Sa</span>
-                </div>
-                <div class="flex-1 flex flex-col items-end gap-1" style="height: 100%;">
-                  <div class="w-full rounded-t bg-indigo-500/60" style="height: 30px;"></div>
-                  <div class="w-full rounded-t bg-slate-600/40" style="height: 8px;"></div>
-                  <span class="text-[10px] text-slate-600 mt-auto">So</span>
-                </div>
-              </div>
-            </div>
-          </div>
+          <h3 class="text-lg font-semibold text-white mb-3">Läuft</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Ihre KI ist aktiv. Anrufe werden beantwortet, Termine gebucht, Erinnerungen versendet – ohne Ihr Zutun.</p>
         </div>
       </div>
 
-      <!-- Feature Cards Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-        <!-- Card 1 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-6 card-hover group">
-          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Anrufe automatisch beantwortet</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Sehen Sie genau, wie viele Kundenanrufe von Ihrer KI übernommen wurden.</p>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-6 card-hover group">
-          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Termine durch AI gebucht</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Alle automatisch gebuchten Termine werden im Dashboard erfasst.</p>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-6 card-hover group">
-          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182"/></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Terminänderungen & Stornierungen</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Nachverfolgung aller verschobenen oder abgesagten Termine.</p>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-6 card-hover group">
-          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"/></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Weitergeleitete Gespräche</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Übersicht über Anrufe, die an Mitarbeiter weitergeleitet wurden.</p>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-6 card-hover group">
-          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-white mb-2">Gesparte Arbeitszeit</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Das System berechnet automatisch, wie viel Zeit Ihr Team durch Automationen spart.</p>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-6 card-hover group">
-          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>
-          </div>
-          <h3 class="text-lg font-semibold text-white mb-2">AI vs Mitarbeiter Anrufe</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Vergleich zwischen automatisierten und manuell geführten Telefonaten.</p>
-        </div>
-      </div>
-
-      <!-- Value Statement -->
-      <div class="fade-up max-w-4xl mx-auto mb-12">
-        <div class="rounded-2xl p-8 sm:p-10 text-center relative overflow-hidden" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(167, 139, 250, 0.06) 50%, rgba(99, 102, 241, 0.08) 100%); border: 1px solid rgba(99, 102, 241, 0.15);">
-          <div class="absolute inset-0 rounded-2xl" style="box-shadow: inset 0 0 60px rgba(99, 102, 241, 0.05);"></div>
-          <p class="relative text-lg sm:text-xl text-slate-300 leading-relaxed font-light">
-            Unsere Kunden sehen im Dashboard sofort den Mehrwert der Automationen – weniger Telefonaufwand, mehr gebuchte Termine und deutlich mehr Zeit für das eigentliche Geschäft.
-          </p>
-        </div>
-      </div>
-
-      <!-- CTA -->
-      <div class="fade-up text-center">
+      <!-- CTA after steps -->
+      <div class="fade-up mt-14 text-center">
         <a href="#kontakt" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-base">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
-          Mehr über unsere Automationen erfahren
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"/></svg>
+          System live sehen
         </a>
       </div>
     </div>
   </section>
 
-  <!-- Divider -->
   <div class="section-divider"></div>
 
-  <!-- ==================== TRUST ==================== -->
-  <section class="py-24 lg:py-32 relative" id="vertrauen">
-    <div class="max-w-7xl mx-auto px-6">
+  <!-- ==================== SOCIAL PROOF ==================== -->
+  <section class="py-24 lg:py-32 relative" id="fallstudie">
+    <div class="max-w-4xl mx-auto px-6">
       <div class="text-center mb-16 fade-up">
-        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Vertrauen</p>
+        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Aus der Praxis</p>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-          Warum Unternehmen auf<br class="hidden sm:block"> <span class="gradient-text">unsere Automationen setzen</span>
+          So sieht das in der <span class="gradient-text">Praxis aus</span>
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-        <!-- Trust Card 1 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-green-500/10 flex items-center justify-center mb-6 group-hover:bg-green-500/20 transition-colors">
-            <svg class="w-7 h-7 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
-          </div>
-          <h3 class="text-xl font-semibold text-white mb-3">DSGVO-konforme Lösungen</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Unsere Systeme sind auf europäische Datenschutzstandards ausgelegt und können DSGVO-konform betrieben werden.</p>
-        </div>
+      <div class="fade-up">
+        <div class="border-glow rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
 
-        <!-- Trust Card 2 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 flex items-center justify-center mb-6 group-hover:bg-indigo-500/20 transition-colors">
-            <svg class="w-7 h-7 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.384 3.175A1.125 1.125 0 014.5 17.29V5.085a1.125 1.125 0 011.536-1.055l5.384 3.175M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM17.25 6.636l2.4-1.416a1.125 1.125 0 011.6 1.015v11.529a1.125 1.125 0 01-1.6 1.016l-2.4-1.416"/></svg>
-          </div>
-          <h3 class="text-xl font-semibold text-white mb-3">Individuelle Automationen</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Jede Lösung wird individuell an Ihre Geschäftsprozesse angepasst.</p>
-        </div>
+          <div class="relative">
+            <div class="mb-8">
+              <p class="text-xl sm:text-2xl font-semibold text-white leading-relaxed mb-6">
+                „Früher haben wir täglich 2-3 Stunden nur mit Terminplanung verbracht. Jetzt bucht die KI die Termine automatisch – und unsere No-Show-Rate ist um ein Viertel gesunken."
+              </p>
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center">
+                  <span class="text-indigo-300 font-bold text-lg">M</span>
+                </div>
+                <div>
+                  <p class="text-white font-medium">Michael R.</p>
+                  <p class="text-slate-400 text-sm">Geschäftsführer, Dienstleistungsunternehmen</p>
+                </div>
+              </div>
+            </div>
 
-        <!-- Trust Card 3 -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-violet-500/10 flex items-center justify-center mb-6 group-hover:bg-violet-500/20 transition-colors">
-            <svg class="w-7 h-7 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959v0a.64.64 0 01-.657.643 48.491 48.491 0 01-4.163-.3c.186 1.613.293 3.25.315 4.907a.656.656 0 01-.658.663v0c-.355 0-.676-.186-.959-.401a1.647 1.647 0 00-1.003-.349c-1.036 0-1.875 1.007-1.875 2.25s.84 2.25 1.875 2.25c.369 0 .713-.128 1.003-.349.283-.215.604-.401.959-.401v0c.31 0 .555.26.532.57a48.039 48.039 0 01-.642 5.056c1.518.19 3.058.309 4.616.354a.64.64 0 00.657-.643v0c0-.355-.186-.676-.401-.959a1.647 1.647 0 01-.349-1.003c0-1.035 1.008-1.875 2.25-1.875 1.243 0 2.25.84 2.25 1.875 0 .369-.128.713-.349 1.003-.215.283-.4.604-.4.959v0c0 .333.277.599.61.58a48.1 48.1 0 005.427-.63 48.05 48.05 0 00.582-4.717.532.532 0 00-.533-.57v0c-.355 0-.676.186-.959.401-.29.221-.634.349-1.003.349-1.035 0-1.875-1.007-1.875-2.25s.84-2.25 1.875-2.25c.37 0 .713.128 1.003.349.283.215.604.401.959.401v0a.656.656 0 00.658-.663 48.422 48.422 0 00-.37-5.36c-1.886.342-3.81.574-5.766.689a.578.578 0 01-.61-.58v0z"/></svg>
+            <!-- Results -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-8 border-t border-white/[0.05]">
+              <div class="text-center p-4 rounded-xl bg-white/[0.02]">
+                <div class="text-3xl font-extrabold gradient-text mb-1">40%</div>
+                <p class="text-slate-400 text-xs">weniger Telefonzeit</p>
+              </div>
+              <div class="text-center p-4 rounded-xl bg-white/[0.02]">
+                <div class="text-3xl font-extrabold gradient-text mb-1">25%</div>
+                <p class="text-slate-400 text-xs">weniger No-Shows</p>
+              </div>
+              <div class="text-center p-4 rounded-xl bg-white/[0.02]">
+                <div class="text-3xl font-extrabold gradient-text mb-1">30%</div>
+                <p class="text-slate-400 text-xs">mehr gebuchte Termine</p>
+              </div>
+            </div>
           </div>
-          <h3 class="text-xl font-semibold text-white mb-3">Nahtlose Integration</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Unsere Automationen integrieren sich in bestehende Kalender, CRM-Systeme und Software.</p>
-        </div>
-
-        <!-- Trust Card 4 -->
-        <div class="fade-up fade-up-delay-4 border-glow rounded-2xl p-8 card-hover group">
-          <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 flex items-center justify-center mb-6 group-hover:bg-cyan-500/20 transition-colors">
-            <svg class="w-7 h-7 text-cyan-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>
-          </div>
-          <h3 class="text-xl font-semibold text-white mb-3">Messbare Ergebnisse</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Alle Automationen werden im Dashboard analysiert und liefern klare Zahlen zu Zeitersparnis und Effizienz.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Divider -->
   <div class="section-divider"></div>
 
-  <!-- ==================== CONTACT ==================== -->
+  <!-- ==================== PRICING ==================== -->
+  <section class="py-24 lg:py-32 relative" id="preise">
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="fade-up text-center">
+        <div class="rounded-3xl p-10 sm:p-14 relative overflow-hidden" style="border: 1px solid rgba(99, 102, 241, 0.15); background: linear-gradient(135deg, rgba(99, 102, 241, 0.06) 0%, rgba(15, 23, 42, 0.8) 50%, rgba(167, 139, 250, 0.04) 100%);">
+          <div class="absolute inset-0 rounded-3xl" style="box-shadow: inset 0 0 80px rgba(99, 102, 241, 0.04);"></div>
+          <div class="relative">
+            <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Preise</p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+              Individuelle Preise für<br class="hidden sm:block"> <span class="gradient-text">individuelle Bedürfnisse</span>
+            </h2>
+            <p class="text-lg text-slate-400 max-w-xl mx-auto mb-8 leading-relaxed">
+              Jedes Unternehmen ist anders. Wir erstellen ein Paket, das genau zu Ihren Anforderungen passt – nicht mehr, nicht weniger.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+              <a href="#kontakt" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-base">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+                Individuelles Angebot anfragen
+              </a>
+            </div>
+            <p class="mt-6 text-sm text-slate-500">Kostenlose Erstberatung. Keine versteckten Kosten.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ==================== FINAL CTA / CONTACT ==================== -->
   <section class="py-24 lg:py-32 relative" id="kontakt">
     <div class="hero-glow" style="top: -40%; opacity: 0.5;"></div>
-    <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="max-w-5xl mx-auto px-6 relative z-10">
       <div class="text-center mb-16 fade-up">
-        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Kontakt</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-          Lassen Sie Ihr Unternehmen<br class="hidden sm:block"> <span class="gradient-text">für sich arbeiten</span>
+        <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Nächster Schritt</p>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-4">
+          Sehen Sie in 15 Minuten, wie<br class="hidden sm:block"> Ihr Unternehmen <span class="gradient-text">automatisiert aussieht</span>
         </h2>
-        <p class="mt-4 text-lg text-slate-400 max-w-2xl mx-auto">
-          Bereit für den nächsten Schritt? Kontaktieren Sie uns für eine kostenlose Beratung.
+        <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+          Kein Verkaufsgespräch. Wir zeigen Ihnen einfach, wie das System bei Ihnen funktionieren würde. Danach entscheiden Sie.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
         <!-- Phone Card -->
         <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 sm:p-10 card-hover text-center">
           <div class="w-16 h-16 rounded-2xl bg-indigo-600/20 flex items-center justify-center mx-auto mb-6 relative pulse-ring">
             <svg class="w-8 h-8 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
           </div>
-          <h3 class="text-xl font-semibold text-white mb-2">Rufen Sie uns an</h3>
-          <p class="text-slate-400 text-sm mb-6">Wir beraten Sie persönlich zu Ihren Automatisierungsmöglichkeiten.</p>
+          <h3 class="text-xl font-semibold text-white mb-2">Direkt anrufen</h3>
+          <p class="text-slate-400 text-sm mb-6">Am schnellsten: Rufen Sie uns an und wir klären alles in einem kurzen Gespräch.</p>
           <a href="tel:+436764431121" class="inline-flex items-center justify-center gap-3 w-full px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-lg">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
             +43 676 4431121
           </a>
         </div>
 
-        <!-- Contact Form Card -->
+        <!-- Contact Form -->
         <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 sm:p-10">
-          <h3 class="text-xl font-semibold text-white mb-2">Schreiben Sie uns</h3>
-          <p class="text-slate-400 text-sm mb-6">Beschreiben Sie Ihre Anforderungen und wir melden uns innerhalb von 24 Stunden.</p>
+          <h3 class="text-xl font-semibold text-white mb-2">Nachricht schreiben</h3>
+          <p class="text-slate-400 text-sm mb-6">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
           <form id="contactForm" class="space-y-4">
             <div>
-              <label for="name" class="block text-sm font-medium text-slate-400 mb-1.5">Name</label>
               <input type="text" id="name" name="name" required
                 class="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-slate-500 text-sm focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/30 transition-colors"
                 placeholder="Ihr Name">
             </div>
             <div>
-              <label for="email" class="block text-sm font-medium text-slate-400 mb-1.5">E-Mail</label>
               <input type="email" id="email" name="email" required
                 class="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-slate-500 text-sm focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/30 transition-colors"
-                placeholder="ihre@email.at">
+                placeholder="Ihre E-Mail">
             </div>
             <div>
-              <label for="message" class="block text-sm font-medium text-slate-400 mb-1.5">Nachricht</label>
-              <textarea id="message" name="message" rows="4" required
+              <input type="tel" id="phone" name="phone"
+                class="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-slate-500 text-sm focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/30 transition-colors"
+                placeholder="Telefonnummer (optional)">
+            </div>
+            <div>
+              <textarea id="message" name="message" rows="3" required
                 class="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-slate-500 text-sm focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/30 transition-colors resize-none"
-                placeholder="Wie können wir Ihnen helfen?"></textarea>
+                placeholder="Was möchten Sie automatisieren?"></textarea>
             </div>
             <button type="submit" id="submitBtn"
               class="inline-flex items-center justify-center gap-3 w-full px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-base">
@@ -1011,15 +714,13 @@
               Nachricht senden
             </button>
             <p class="text-xs text-slate-500 leading-relaxed mt-3">
-              Mit dem Absenden des Formulars stimmen Sie zu, dass Ihre Angaben zur Bearbeitung Ihrer Anfrage gespeichert werden. Weitere Informationen finden Sie in unserer <a href="/datenschutz.html" class="text-indigo-400 hover:text-indigo-300 underline">Datenschutzerklärung</a>.
+              Mit dem Absenden stimmen Sie zu, dass Ihre Angaben zur Bearbeitung gespeichert werden. <a href="/datenschutz.html" class="text-indigo-400 hover:text-indigo-300 underline">Datenschutzerklärung</a>
             </p>
-            <!-- Success message -->
             <div id="formSuccess" class="hidden rounded-xl bg-green-500/10 border border-green-500/20 p-4 text-center">
-              <p class="text-green-400 text-sm font-medium">Ihre Nachricht wurde erfolgreich gesendet. Wir melden uns in Kürze!</p>
+              <p class="text-green-400 text-sm font-medium">Nachricht gesendet. Wir melden uns in Kürze!</p>
             </div>
-            <!-- Error message -->
             <div id="formError" class="hidden rounded-xl bg-red-500/10 border border-red-500/20 p-4 text-center">
-              <p class="text-red-400 text-sm font-medium">Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt.</p>
+              <p class="text-red-400 text-sm font-medium">Fehler aufgetreten. Bitte kontaktieren Sie uns direkt.</p>
             </div>
           </form>
         </div>
@@ -1035,7 +736,7 @@
           <a href="#" class="text-xl font-bold text-white tracking-tight">
             Ayvaz <span class="gradient-text">Automations</span>
           </a>
-          <p class="text-sm text-slate-500 mt-2">AI Automationen für Unternehmen</p>
+          <p class="text-sm text-slate-500 mt-2">Kundenkommunikation. Automatisiert.</p>
         </div>
         <div class="flex items-center gap-6">
           <a href="tel:+436764431121" class="text-sm text-slate-400 hover:text-white transition-colors">+43 676 4431121</a>
@@ -1055,14 +756,6 @@
 
   <!-- ==================== SCRIPTS ==================== -->
   <script>
-    // Animations
-    const style = document.createElement('style');
-    style.textContent = `
-      @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
-    `;
-    document.head.appendChild(style);
-
     // Header scroll effect
     const header = document.getElementById('header');
     window.addEventListener('scroll', () => {
@@ -1112,18 +805,16 @@
       });
     });
 
-    // Scroll animations (Intersection Observer)
+    // Scroll animations
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
+        if (entry.isIntersecting) entry.target.classList.add('visible');
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
     document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-    // Contact form handler
+    // Contact form
     const contactForm = document.getElementById('contactForm');
     if (contactForm) {
       contactForm.addEventListener('submit', async function(e) {
@@ -1133,6 +824,7 @@
         const formError = document.getElementById('formError');
         const name = document.getElementById('name').value;
         const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
         const message = document.getElementById('message').value;
 
         submitBtn.disabled = true;
@@ -1141,8 +833,8 @@
         formError.classList.add('hidden');
 
         try {
-          // Send via mailto fallback
-          const mailtoLink = 'mailto:info@ayvaz.at?subject=' + encodeURIComponent('Kontaktanfrage von ' + name) + '&body=' + encodeURIComponent('Name: ' + name + '\nE-Mail: ' + email + '\n\nNachricht:\n' + message);
+          const body = 'Name: ' + name + '\nE-Mail: ' + email + (phone ? '\nTelefon: ' + phone : '') + '\n\nNachricht:\n' + message;
+          const mailtoLink = 'mailto:info@ayvaz.at?subject=' + encodeURIComponent('Anfrage von ' + name) + '&body=' + encodeURIComponent(body);
           window.location.href = mailtoLink;
           formSuccess.classList.remove('hidden');
           contactForm.reset();
@@ -1154,6 +846,38 @@
         submitBtn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"/></svg> Nachricht senden';
       });
     }
+
+    // Audio player
+    function toggleAudio() {
+      const audio = document.getElementById('demoAudio');
+      const playIcon = document.getElementById('playIcon');
+      const pauseIcon = document.getElementById('pauseIcon');
+      const durationEl = document.getElementById('audioDuration');
+
+      if (audio.paused) {
+        audio.play();
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+      } else {
+        audio.pause();
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+      }
+
+      audio.addEventListener('timeupdate', () => {
+        const mins = Math.floor(audio.currentTime / 60);
+        const secs = Math.floor(audio.currentTime % 60).toString().padStart(2, '0');
+        durationEl.textContent = mins + ':' + secs;
+      });
+
+      audio.addEventListener('ended', () => {
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+        durationEl.textContent = '0:00';
+      });
+    }
+    // Expose to onclick
+    window.toggleAudio = toggleAudio;
 
     // Smooth scroll
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
