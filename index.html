@@ -140,6 +140,22 @@
     @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
 
+    .audio-play-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .audio-play-btn:hover, .audio-play-btn:active {
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Mobile-specific touch improvements */
+    @media (max-width: 640px) {
+      .card-hover:hover {
+        transform: none;
+        box-shadow: none;
+      }
+    }
+
     @keyframes pulse-ring {
       0% { transform: scale(1); opacity: 0.8; }
       100% { transform: scale(1.5); opacity: 0; }
@@ -200,9 +216,9 @@
       </div>
 
       <!-- Headline -->
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6" style="animation: fadeInUp 0.8s ease 0.4s both;">
-        Wir automatisieren Ihre<br>
-        Terminbuchung, Anrufe und<br>
+      <h1 class="text-[1.75rem] sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] sm:leading-[1.1] mb-6" style="animation: fadeInUp 0.8s ease 0.4s both;">
+        Wir automatisieren Ihre<br class="hidden sm:block">
+        Terminbuchung, Anrufe und<br class="hidden sm:block">
         <span class="gradient-text">Kundenkommunikation</span>
       </h1>
 
@@ -213,12 +229,12 @@
       </p>
 
       <!-- CTA Buttons -->
-      <div class="flex flex-col sm:flex-row gap-4 justify-center" style="animation: fadeInUp 0.8s ease 0.8s both;">
-        <a href="#kontakt" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-base">
+      <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-2 sm:px-0" style="animation: fadeInUp 0.8s ease 0.8s both;">
+        <a href="#kontakt" class="inline-flex items-center justify-center gap-2.5 sm:gap-3 px-6 sm:px-8 py-3.5 sm:py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition-all btn-glow text-sm sm:text-base">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"/></svg>
           System live sehen
         </a>
-        <a href="#kontakt" class="inline-flex items-center justify-center gap-3 px-8 py-4 border border-slate-500/60 hover:border-indigo-400/70 text-white font-semibold rounded-xl transition-all hover:bg-white/5 text-base">
+        <a href="#kontakt" class="inline-flex items-center justify-center gap-2.5 sm:gap-3 px-6 sm:px-8 py-3.5 sm:py-4 border border-slate-500/60 hover:border-indigo-400/70 text-white font-semibold rounded-xl transition-all hover:bg-white/5 text-sm sm:text-base">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           In 15 Minuten verstehen
         </a>
@@ -236,7 +252,7 @@
           <audio id="demoAudio" class="hidden" preload="none">
             <source src="demo-greeting.m4a" type="audio/mp4">
           </audio>
-          <button id="audioPlayBtn" onclick="toggleAudio()" class="w-full flex items-center gap-4 px-4 py-3 rounded-xl transition-colors group cursor-pointer" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);" onmouseover="this.style.background='rgba(255,255,255,0.06)'" onmouseout="this.style.background='rgba(255,255,255,0.03)'">
+          <button id="audioPlayBtn" onclick="toggleAudio()" class="w-full flex items-center gap-3 sm:gap-4 px-3 sm:px-4 py-3 rounded-xl transition-colors group cursor-pointer audio-play-btn">
             <div class="w-10 h-10 rounded-full bg-indigo-600 flex items-center justify-center flex-shrink-0 group-hover:bg-indigo-500 transition-colors">
               <svg id="playIcon" class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5.14v14l11-7-11-7z"/></svg>
               <svg id="pauseIcon" class="w-5 h-5 text-white hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
@@ -251,17 +267,17 @@
       </div>
 
       <!-- Trust line -->
-      <div class="mt-10 mb-24 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-slate-500" style="animation: fadeInUp 0.8s ease 1s both;">
+      <div class="mt-10 mb-16 sm:mb-24 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-x-8 text-sm text-slate-500" style="animation: fadeInUp 0.8s ease 1s both;">
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+          <svg class="w-4 h-4 text-green-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
           Keine Einrichtungsgebühr
         </div>
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+          <svg class="w-4 h-4 text-green-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
           In Ihre Systeme integriert
         </div>
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
+          <svg class="w-4 h-4 text-green-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg>
           DSGVO-konform
         </div>
       </div>
@@ -271,32 +287,32 @@
   <div class="section-divider"></div>
 
   <!-- ==================== PROBLEM ==================== -->
-  <section class="py-24 lg:py-32 relative" id="problem">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="problem">
     <div class="max-w-5xl mx-auto px-6">
-      <div class="text-center mb-16 fade-up">
+      <div class="text-center mb-10 sm:mb-16 fade-up">
         <p class="text-sm font-semibold text-red-400 tracking-wide uppercase mb-4">Das kostet Sie Geld</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
           Jeden Tag gehen Kunden verloren.<br class="hidden sm:block"> Nicht wegen Ihrem Angebot –<br class="hidden sm:block"> sondern weil <span class="text-red-400">niemand abhebt.</span>
         </h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <!-- Pain 1 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 card-hover">
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-5 sm:p-8 card-hover">
           <div class="text-4xl font-extrabold text-red-400/80 mb-4">62%</div>
           <h3 class="text-lg font-semibold text-white mb-3">der Anrufe werden nicht beantwortet</h3>
           <p class="text-slate-400 text-sm leading-relaxed">Während Ihr Team arbeitet, mit Kunden spricht oder in der Pause ist, klingelt das Telefon ins Leere. Jeder verpasste Anruf ist ein verlorener Kunde.</p>
         </div>
 
         <!-- Pain 2 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 card-hover">
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-5 sm:p-8 card-hover">
           <div class="text-4xl font-extrabold text-red-400/80 mb-4">3+ Std.</div>
           <h3 class="text-lg font-semibold text-white mb-3">pro Tag für Telefonate und Terminplanung</h3>
           <p class="text-slate-400 text-sm leading-relaxed">Anrufe entgegennehmen, Termine koordinieren, Erinnerungen verschicken. Das ist keine produktive Arbeit – das ist Verwaltung, die Ihr Team ausbremst.</p>
         </div>
 
         <!-- Pain 3 -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-8 card-hover">
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-5 sm:p-8 card-hover">
           <div class="text-4xl font-extrabold text-red-400/80 mb-4">30%</div>
           <h3 class="text-lg font-semibold text-white mb-3">der Termine werden nicht eingehalten</h3>
           <p class="text-slate-400 text-sm leading-relaxed">Ohne automatische Erinnerungen vergessen Kunden ihre Termine. Das Ergebnis: leere Zeitfenster, verlorener Umsatz, frustrierte Mitarbeiter.</p>
@@ -315,11 +331,11 @@
   <div class="section-divider"></div>
 
   <!-- ==================== SOLUTION ==================== -->
-  <section class="py-24 lg:py-32 relative" id="loesung">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="loesung">
     <div class="max-w-5xl mx-auto px-6">
-      <div class="text-center mb-16 fade-up">
+      <div class="text-center mb-10 sm:mb-16 fade-up">
         <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Was wir für Sie tun</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
           Wir automatisieren Ihre<br class="hidden sm:block"> <span class="gradient-text">Kundenkommunikation</span>
         </h2>
         <p class="mt-6 text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
@@ -329,7 +345,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <!-- Solution 1 -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 card-hover">
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-5 sm:p-8 card-hover">
           <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5">
             <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
           </div>
@@ -338,7 +354,7 @@
         </div>
 
         <!-- Solution 2 -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 card-hover">
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-5 sm:p-8 card-hover">
           <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5">
             <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
           </div>
@@ -347,7 +363,7 @@
         </div>
 
         <!-- Solution 3 -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-8 card-hover">
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-5 sm:p-8 card-hover">
           <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-5">
             <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"/></svg>
           </div>
@@ -361,11 +377,11 @@
   <div class="section-divider"></div>
 
   <!-- ==================== KONTROLLE / SICHERHEIT ==================== -->
-  <section class="py-24 lg:py-32 relative" id="kontrolle">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="kontrolle">
     <div class="max-w-5xl mx-auto px-6">
-      <div class="text-center mb-16 fade-up">
+      <div class="text-center mb-10 sm:mb-16 fade-up">
         <p class="text-sm font-semibold text-green-400 tracking-wide uppercase mb-4">Kein Risiko</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
           Volle Kontrolle.<br class="hidden sm:block"> <span class="gradient-text">Null Risiko.</span>
         </h2>
         <p class="mt-6 text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
@@ -375,7 +391,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Control 1: Weiterleitung -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-7 card-hover">
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-5 sm:p-7 card-hover">
           <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"/></svg>
           </div>
@@ -384,7 +400,7 @@
         </div>
 
         <!-- Control 2: Kalenderabgleich -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-7 card-hover">
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-5 sm:p-7 card-hover">
           <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           </div>
@@ -393,7 +409,7 @@
         </div>
 
         <!-- Control 3: Rufnummer-Erkennung -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-7 card-hover">
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-5 sm:p-7 card-hover">
           <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 9h3.75M15 12h3.75M15 15h3.75M4.5 19.5h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5zm6-10.125a1.875 1.875 0 11-3.75 0 1.875 1.875 0 013.75 0zm1.294 6.336a6.721 6.721 0 01-3.17.789 6.721 6.721 0 01-3.168-.789 3.376 3.376 0 016.338 0z"/></svg>
           </div>
@@ -402,7 +418,7 @@
         </div>
 
         <!-- Control 4: Zusammenfassung -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-7 card-hover">
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-5 sm:p-7 card-hover">
           <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
           </div>
@@ -411,7 +427,7 @@
         </div>
 
         <!-- Control 5: No-Show Schutz -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-7 card-hover">
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-5 sm:p-7 card-hover">
           <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
           </div>
@@ -420,7 +436,7 @@
         </div>
 
         <!-- Control 6: DSGVO -->
-        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-7 card-hover">
+        <div class="fade-up fade-up-delay-3 border-glow rounded-2xl p-5 sm:p-7 card-hover">
           <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-4">
             <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
           </div>
@@ -434,11 +450,11 @@
   <div class="section-divider"></div>
 
   <!-- ==================== RESULTS / BENEFITS ==================== -->
-  <section class="py-24 lg:py-32 relative" id="ergebnisse">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="ergebnisse">
     <div class="max-w-5xl mx-auto px-6">
-      <div class="text-center mb-16 fade-up">
+      <div class="text-center mb-10 sm:mb-16 fade-up">
         <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Was sich ändert</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
           Weniger Aufwand. Mehr Kunden.<br class="hidden sm:block"> <span class="gradient-text">Messbare Ergebnisse.</span>
         </h2>
       </div>
@@ -446,12 +462,12 @@
       <!-- Before / After comparison -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
         <!-- BEFORE -->
-        <div class="fade-up border-glow rounded-2xl p-8">
-          <div class="flex items-center gap-3 mb-6">
-            <div class="w-10 h-10 rounded-lg bg-red-500/10 flex items-center justify-center">
+        <div class="fade-up border-glow rounded-2xl p-5 sm:p-8">
+          <div class="flex items-center gap-3 mb-5 sm:mb-6">
+            <div class="w-10 h-10 rounded-lg bg-red-500/10 flex items-center justify-center flex-shrink-0">
               <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
             </div>
-            <h3 class="text-lg font-semibold text-red-400">Ohne Automatisierung</h3>
+            <h3 class="text-base sm:text-lg font-semibold text-red-400">Ohne Automatisierung</h3>
           </div>
           <ul class="space-y-4">
             <li class="flex items-start gap-3 text-slate-400 text-sm">
@@ -474,12 +490,12 @@
         </div>
 
         <!-- AFTER -->
-        <div class="fade-up fade-up-delay-1 rounded-2xl p-8 relative overflow-hidden" style="border: 1px solid rgba(99, 102, 241, 0.2); background: rgba(99, 102, 241, 0.03);">
-          <div class="flex items-center gap-3 mb-6">
-            <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center">
+        <div class="fade-up fade-up-delay-1 rounded-2xl p-5 sm:p-8 relative overflow-hidden" style="border: 1px solid rgba(99, 102, 241, 0.2); background: rgba(99, 102, 241, 0.03);">
+          <div class="flex items-center gap-3 mb-5 sm:mb-6">
+            <div class="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center flex-shrink-0">
               <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
             </div>
-            <h3 class="text-lg font-semibold text-green-400">Mit Ayvaz Automations</h3>
+            <h3 class="text-base sm:text-lg font-semibold text-green-400">Mit Ayvaz Automations</h3>
           </div>
           <ul class="space-y-4">
             <li class="flex items-start gap-3 text-slate-300 text-sm">
@@ -504,15 +520,15 @@
 
       <!-- Stats -->
       <div class="fade-up grid grid-cols-1 sm:grid-cols-3 gap-6">
-        <div class="text-center p-8 rounded-2xl border-glow">
+        <div class="text-center p-5 sm:p-8 rounded-2xl border-glow">
           <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">40%</div>
           <p class="text-slate-400 text-sm">weniger Telefonzeit<br>für Ihr Team</p>
         </div>
-        <div class="text-center p-8 rounded-2xl border-glow">
+        <div class="text-center p-5 sm:p-8 rounded-2xl border-glow">
           <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">25%</div>
           <p class="text-slate-400 text-sm">weniger No-Shows<br>durch Erinnerungen</p>
         </div>
-        <div class="text-center p-8 rounded-2xl border-glow">
+        <div class="text-center p-5 sm:p-8 rounded-2xl border-glow">
           <div class="text-4xl sm:text-5xl font-extrabold gradient-text mb-2">100%</div>
           <p class="text-slate-400 text-sm">der Anrufe beantwortet<br>auch nachts und am Wochenende</p>
         </div>
@@ -523,11 +539,11 @@
   <div class="section-divider"></div>
 
   <!-- ==================== HOW IT WORKS ==================== -->
-  <section class="py-24 lg:py-32 relative" id="ablauf">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="ablauf">
     <div class="max-w-4xl mx-auto px-6">
-      <div class="text-center mb-16 fade-up">
+      <div class="text-center mb-10 sm:mb-16 fade-up">
         <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">So einfach geht's</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
           In 3 Schritten zur<br class="hidden sm:block"> <span class="gradient-text">automatisierten Kommunikation</span>
         </h2>
       </div>
@@ -574,22 +590,22 @@
   <div class="section-divider"></div>
 
   <!-- ==================== SOCIAL PROOF ==================== -->
-  <section class="py-24 lg:py-32 relative" id="fallstudie">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="fallstudie">
     <div class="max-w-4xl mx-auto px-6">
-      <div class="text-center mb-16 fade-up">
+      <div class="text-center mb-10 sm:mb-16 fade-up">
         <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Aus der Praxis</p>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
           So sieht das in der <span class="gradient-text">Praxis aus</span>
         </h2>
       </div>
 
       <div class="fade-up">
-        <div class="border-glow rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+        <div class="border-glow rounded-2xl sm:rounded-3xl p-5 sm:p-12 relative overflow-hidden">
           <div class="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
 
           <div class="relative">
             <div class="mb-8">
-              <p class="text-xl sm:text-2xl font-semibold text-white leading-relaxed mb-6">
+              <p class="text-base sm:text-2xl font-semibold text-white leading-relaxed mb-6">
                 „Früher haben wir täglich 2-3 Stunden nur mit Terminplanung verbracht. Jetzt bucht die KI die Termine automatisch – und unsere No-Show-Rate ist um ein Viertel gesunken."
               </p>
               <div class="flex items-center gap-4">
@@ -627,14 +643,14 @@
   <div class="section-divider"></div>
 
   <!-- ==================== PRICING ==================== -->
-  <section class="py-24 lg:py-32 relative" id="preise">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="preise">
     <div class="max-w-3xl mx-auto px-6">
       <div class="fade-up text-center">
-        <div class="rounded-3xl p-10 sm:p-14 relative overflow-hidden" style="border: 1px solid rgba(99, 102, 241, 0.15); background: linear-gradient(135deg, rgba(99, 102, 241, 0.06) 0%, rgba(15, 23, 42, 0.8) 50%, rgba(167, 139, 250, 0.04) 100%);">
+        <div class="rounded-2xl sm:rounded-3xl p-6 sm:p-10 lg:p-14 relative overflow-hidden" style="border: 1px solid rgba(99, 102, 241, 0.15); background: linear-gradient(135deg, rgba(99, 102, 241, 0.06) 0%, rgba(15, 23, 42, 0.8) 50%, rgba(167, 139, 250, 0.04) 100%);">
           <div class="absolute inset-0 rounded-3xl" style="box-shadow: inset 0 0 80px rgba(99, 102, 241, 0.04);"></div>
           <div class="relative">
             <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Preise</p>
-            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight mb-4">
               Individuelle Preise für<br class="hidden sm:block"> <span class="gradient-text">individuelle Bedürfnisse</span>
             </h2>
             <p class="text-lg text-slate-400 max-w-xl mx-auto mb-8 leading-relaxed">
@@ -656,10 +672,10 @@
   <div class="section-divider"></div>
 
   <!-- ==================== FINAL CTA / CONTACT ==================== -->
-  <section class="py-24 lg:py-32 relative" id="kontakt">
+  <section class="py-16 sm:py-24 lg:py-32 relative" id="kontakt">
     <div class="hero-glow" style="top: -40%; opacity: 0.5;"></div>
     <div class="max-w-5xl mx-auto px-6 relative z-10">
-      <div class="text-center mb-16 fade-up">
+      <div class="text-center mb-10 sm:mb-16 fade-up">
         <p class="text-sm font-semibold text-indigo-400 tracking-wide uppercase mb-4">Nächster Schritt</p>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-4">
           Sehen Sie in 15 Minuten, wie<br class="hidden sm:block"> Ihr Unternehmen <span class="gradient-text">automatisiert aussieht</span>
@@ -671,8 +687,8 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
         <!-- Phone Card -->
-        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-8 sm:p-10 card-hover text-center">
-          <div class="w-16 h-16 rounded-2xl bg-indigo-600/20 flex items-center justify-center mx-auto mb-6 relative pulse-ring">
+        <div class="fade-up fade-up-delay-1 border-glow rounded-2xl p-6 sm:p-10 card-hover text-center">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-indigo-600/20 flex items-center justify-center mx-auto mb-5 sm:mb-6 relative pulse-ring">
             <svg class="w-8 h-8 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
           </div>
           <h3 class="text-xl font-semibold text-white mb-2">Direkt anrufen</h3>
@@ -684,8 +700,8 @@
         </div>
 
         <!-- Contact Form -->
-        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-8 sm:p-10">
-          <h3 class="text-xl font-semibold text-white mb-2">Nachricht schreiben</h3>
+        <div class="fade-up fade-up-delay-2 border-glow rounded-2xl p-6 sm:p-10">
+          <h3 class="text-lg sm:text-xl font-semibold text-white mb-2">Nachricht schreiben</h3>
           <p class="text-slate-400 text-sm mb-6">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
           <form id="contactForm" class="space-y-4">
             <div>
@@ -729,22 +745,22 @@
   </section>
 
   <!-- ==================== FOOTER ==================== -->
-  <footer class="border-t border-white/[0.05] py-12">
+  <footer class="border-t border-white/[0.05] py-8 sm:py-12">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-        <div class="text-center md:text-left">
-          <a href="#" class="text-xl font-bold text-white tracking-tight">
+      <div class="flex flex-col items-center gap-4 sm:flex-row sm:justify-between sm:gap-6">
+        <div class="text-center sm:text-left">
+          <a href="#" class="text-lg sm:text-xl font-bold text-white tracking-tight">
             Ayvaz <span class="gradient-text">Automations</span>
           </a>
-          <p class="text-sm text-slate-500 mt-2">Kundenkommunikation. Automatisiert.</p>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1.5">Kundenkommunikation. Automatisiert.</p>
         </div>
-        <div class="flex items-center gap-6">
+        <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-6">
           <a href="tel:+436764431121" class="text-sm text-slate-400 hover:text-white transition-colors">+43 676 4431121</a>
-          <span class="text-slate-700">|</span>
+          <span class="text-slate-700 hidden sm:inline">|</span>
           <a href="mailto:info@ayvaz.at" class="text-sm text-slate-400 hover:text-white transition-colors">info@ayvaz.at</a>
         </div>
       </div>
-      <div class="mt-8 pt-8 border-t border-white/[0.05] flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="mt-6 sm:mt-8 pt-6 sm:pt-8 border-t border-white/[0.05] flex flex-col items-center gap-3 sm:flex-row sm:justify-between sm:gap-4">
         <p class="text-xs text-slate-600">&copy; 2026 Ayvaz Automations. Alle Rechte vorbehalten.</p>
         <div class="flex items-center gap-6">
           <a href="/impressum.html" class="text-xs text-slate-500 hover:text-white transition-colors">Impressum</a>
